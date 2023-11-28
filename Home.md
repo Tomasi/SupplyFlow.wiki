@@ -13,7 +13,7 @@ Mantenha o controle completo sobre todos os produtos em seu estoque. O SupplyFlo
 ## Fornecedores e Produtos Padrões
 
 
-# Fornecedores
+### Fornecedores
 
 | Nome do Fornecedor | Prazo de Entrega | Email                           |
 | ------------------- | ----------------- | ------------------------------- |
@@ -24,6 +24,51 @@ Mantenha o controle completo sobre todos os produtos em seu estoque. O SupplyFlo
 | Frios               | 4 dias            | supplyflowpedidos@gmail.com     |
 
 # Produtos
+
+# Produtos
+
+| Código     | Descrição                              | Nome do Fornecedor |
+| ---------- | -------------------------------------- | ------------------- |
+| BEB003     | Água Mineral 1,5L                      | Bebidas             |
+| BEB004     | Suco de Uva Integral 1L               | Bebidas             |
+| BEB005     | Cerveja Artesanal 500ml               | Bebidas             |
+| BEB006     | Energético 250ml                       | Bebidas             |
+| BEB007     | Chá Gelado de Pêssego 1L              | Bebidas             |
+| BEB008     | Água de Coco 330ml                     | Bebidas             |
+| BEB009     | Refrigerante de Guaraná 2L             | Bebidas             |
+| BEB010     | Suco Detox 500ml                       | Bebidas             |
+| ACO003     | Picanha Argentina 1kg                 | Açougue             |
+| ACO004     | Linguiça Toscana 500g                  | Açougue             |
+| ACO005     | Costela Bovina 1,5kg                   | Açougue             |
+| ACO006     | Coxinha da Asa de Frango 800g          | Açougue             |
+| ACO007     | Alcatra em Bifes 700g                  | Açougue             |
+| ACO008     | Salsicha de Frango 400g                | Açougue             |
+| ACO009     | Carne Moída de Patinho 500g            | Açougue             |
+| ACO010     | Cordeiro em Cubos 600g                 | Açougue             |
+| CER003     | Granola com Castanhas 400g             | Cereais             |
+| CER004     | Flocos de Milho 500g                   | Cereais             |
+| CER005     | Aveia Instantânea 300g                 | Cereais             |
+| CER006     | Barra de Cereal de Frutas 200g         | Cereais             |
+| CER007     | Aveia em Flocos Finos 400g             | Cereais             |
+| CER008     | Mix de Cereais Integrais 350g          | Cereais             |
+| CER009     | Farinha de Quinoa 250g                 | Cereais             |
+| CER010     | Muesli com Frutas Secas 500g           | Cereais             |
+| ENL003     | Sardinha em Óleo 125g                  | Enlatados           |
+| ENL004     | Ervilhas em Conserva 300g              | Enlatados           |
+| ENL005     | Atum Sólido em Óleo 170g               | Enlatados           |
+| ENL006     | Milho Verde em Conserva 200g           | Enlatados           |
+| ENL007     | Feijão Branco Pronto 400g              | Enlatados           |
+| ENL008     | Cogumelos em Conserva 250g             | Enlatados           |
+| ENL009     | Tomate Pelado em Lata 800g             | Enlatados           |
+| ENL010     | Champignon Fatias 150g                 | Enlatados           |
+| FRI003     | Queijo Gorgonzola 250g                 | Frios               |
+| FRI004     | Salame Italiano 300g                   | Frios               |
+| FRI005     | Presunto Parma Fatias Finas 100g       | Frios               |
+| FRI006     | Mortadela de Peru 200g                 | Frios               |
+| FRI007     | Queijo Brie 150g                       | Frios               |
+| FRI008     | Pastrami de Carne Suína 250g           | Frios               |
+| FRI009     | Queijo Roquefort 200g                  | Frios               |
+| FRI010     | Salame de Chocolate 150g               | Frios               |
 
 ## Fluxo de Negócio
 
