@@ -23,9 +23,7 @@ Mantenha o controle completo sobre todos os produtos em seu estoque. O SupplyFlo
 | Enlatados           | 3 dias            | supplyflowpedidos@gmail.com     |
 | Frios               | 4 dias            | supplyflowpedidos@gmail.com     |
 
-# Produtos
-
-# Produtos
+## Produtos
 
 | Código     | Descrição                              | Nome do Fornecedor |
 | ---------- | -------------------------------------- | ------------------- |
