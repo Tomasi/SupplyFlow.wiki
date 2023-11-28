@@ -12,6 +12,19 @@ Mantenha o controle completo sobre todos os produtos em seu estoque. O SupplyFlo
 
 ## Fornecedores e Produtos Padrões
 
+
+# Fornecedores
+
+| Nome do Fornecedor | Prazo de Entrega | Email                           |
+| ------------------- | ----------------- | ------------------------------- |
+| Bebidas             | 7 dias            | supplyflowpedidos@gmail.com     |
+| Açougue             | 5 dias            | supplyflowpedidos@gmail.com     |
+| Cereais             | 4 dias            | supplyflowpedidos@gmail.com     |
+| Enlatados           | 3 dias            | supplyflowpedidos@gmail.com     |
+| Frios               | 4 dias            | supplyflowpedidos@gmail.com     |
+
+# Produtos
+
 ## Fluxo de Negócio
 
 ## Geração Automática de Pedidos de Compra
