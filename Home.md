@@ -13,3 +13,7 @@ Mantenha o controle completo sobre todos os produtos em seu estoque. O SupplyFlo
 ## Fornecedores e Produtos Padrões
 
 ## Fluxo de Negócio
+
+## Geração Automática de Pedidos de Compra
+
+## Aprovação com Envio Imediato a Fornecedores
