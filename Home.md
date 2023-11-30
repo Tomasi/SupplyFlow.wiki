@@ -84,5 +84,7 @@ Após o sistema verificar a necessidade de compra após cada venda gerada, é ge
 
 ## Aprovação com Envio Imediato a Fornecedores
 
+Contatos com fornecedores podem atrasar o fluxo de trabalho, ocasionando muitas vezes em esquecimento. Pensando nisso, ao gerar uma nova aprovação de um pedido, este já é automáticamente enviado ao e-mail cadastrado do fornecedor. Tornando a operação mais ágil.
+
 ![SupplyFlow Fluxo drawio](https://github.com/Tomasi/SupplyFlow/assets/61890715/bad8c214-8c70-4a31-ac52-fd78df61d60b)
 
