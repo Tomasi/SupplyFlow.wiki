@@ -82,6 +82,22 @@ O produto oferece funcionalidade para melhorar e tornar mais seguro a compra de 
 
 Após o sistema verificar a necessidade de compra após cada venda gerada, é gerado de forma automática um pedido de compra, esse fica disponível para aprovação na janela de pedidos do sistema, você ainda pode realizar revisões no pedido para gerir de sua forma. Seguindo assim o fluxo de aprovação e envio de e-mail ao fornecedor.
 
+E como funciona o cálculo? Bem, primeiro é feito uma média aritmética dos movimentos de saída nos últimos 30 dias para encontrar o estoque de <i>segurança do produto</i>. Agora que temos o estoque de segurança, precisamos descobrir o ponto de ressuprimento, ou seja, a quantidade limite de estoque para uma nova compra, para isso, primeiro precisamos de tempo entre compras do produto, aqui podemos fazer uma média de dias entre compras no último mês. Agora sim podemos saber o ponto de ressuprimento através da fórmula:
+
+PR = Dm x T + Es
+
+Vamos usar um exemplo prático. Usaremos o Fornecedor de bebidas para esse fim, sabemos que ele possue um tempo de entrega de 7 dias, faremos compras do produto <b>Água Mineral 1,5L</b> com 150 unidades, venderemos 130 unidades. Com um tempo entre compras de 7 dias, ou seja, fazemos uma entrada desse produto a cada 7 dias. Teremos o seguinte resultado:
+
+Média de vendas: 4
+
+Estoque de Segurança: 7 * 4
+
+Tempo entre Compras: 7
+
+Ponto de Ressuprimento: MediaVendas * TempoEntreCompras + EstoqueSeguranca 
+
+Gerando um ponto de ressuprimento de 60 unidades em estoque, quando este esta menor que a quantidade em estoque, o próprio sistema gera um novo pedido com a quantidade encontrada no ponto de ressuprimento, assim, gerando um novo pedido de forma automática de 60 unidades.
+
 ## Aprovação com Envio Imediato a Fornecedores
 
 Contatos com fornecedores podem atrasar o fluxo de trabalho, ocasionando muitas vezes em esquecimento. Pensando nisso, ao gerar uma nova aprovação de um pedido, este já é automáticamente enviado ao e-mail cadastrado do fornecedor. Tornando a operação mais ágil.
