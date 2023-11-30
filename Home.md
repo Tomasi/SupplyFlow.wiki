@@ -72,6 +72,11 @@ Mantenha o controle completo sobre todos os produtos em seu estoque. O SupplyFlo
 
 ## Fluxo de Negócio
 
+![SupplyFlow FluxoNegocio drawio (1)](https://github.com/Tomasi/SupplyFlow/assets/61890715/74b5b503-2300-472f-8320-57410a5e2dd9)
+
 ## Geração Automática de Pedidos de Compra
 
 ## Aprovação com Envio Imediato a Fornecedores
+
+![SupplyFlow Fluxo drawio](https://github.com/Tomasi/SupplyFlow/assets/61890715/bad8c214-8c70-4a31-ac52-fd78df61d60b)
+
