@@ -78,6 +78,10 @@ SupplyFlow visa um fluxo de negócio simples e prático para promover uma melhor
 
 ## Geração Automática de Pedidos de Compra
 
+O produto oferece funcionalidade para melhorar e tornar mais seguro a compra de produtos, usando diversar informações de movimentação e estoque, tirando a necessidade do responsável de aderir a verificação física de seu estoque, possibilitando assim um melhor aproveitamento de seu tempo. 
+
+Após o sistema verificar a necessidade de compra após cada venda gerada, é gerado de forma automática um pedido de compra, esse fica disponível para aprovação na janela de pedidos do sistema, você ainda pode realizar revisões no pedido para gerir de sua forma. Seguindo assim o fluxo de aprovação e envio de e-mail ao fornecedor.
+
 ## Aprovação com Envio Imediato a Fornecedores
 
 ![SupplyFlow Fluxo drawio](https://github.com/Tomasi/SupplyFlow/assets/61890715/bad8c214-8c70-4a31-ac52-fd78df61d60b)
