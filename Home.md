@@ -96,7 +96,7 @@ Tempo entre Compras: 7
 
 Ponto de Ressuprimento: MediaVendas * TempoEntreCompras + EstoqueSeguranca 
 
-Gerando um ponto de ressuprimento de 60 unidades em estoque, quando este esta menor que a quantidade em estoque, o próprio sistema gera um novo pedido com a quantidade encontrada no ponto de ressuprimento, assim, gerando um novo pedido de forma automática de 60 unidades.
+Gerando um ponto de ressuprimento de 60 unidades em estoque, se o estoque estiver abaixo dessa quantidade, o próprio sistema gera um novo pedido com a quantidade encontrada no ponto de ressuprimento, assim, gerando um novo pedido de forma automática de 60 unidades.
 
 ## Aprovação com Envio Imediato a Fornecedores
 
