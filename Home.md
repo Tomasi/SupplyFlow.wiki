@@ -72,6 +72,8 @@ Mantenha o controle completo sobre todos os produtos em seu estoque. O SupplyFlo
 
 ## Fluxo de Negócio
 
+SupplyFlow visa um fluxo de negócio simples e prático para promover uma melhor experiência do usuário. Toda a operação inicia-se no pedido de compra, esse que pode ser gerado de forma manual pelo responsável do estoque ou de forma automática através de cálculos de ressuprimento pelo próprio sistema. Segue um diagrama para seu melhor entendimento.
+
 ![SupplyFlow FluxoNegocio drawio (1)](https://github.com/Tomasi/SupplyFlow/assets/61890715/74b5b503-2300-472f-8320-57410a5e2dd9)
 
 ## Geração Automática de Pedidos de Compra
