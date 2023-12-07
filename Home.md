@@ -98,6 +98,8 @@ Ponto de Ressuprimento: MediaVendas * TempoEntreCompras + EstoqueSeguranca
 
 Gerando um ponto de ressuprimento de 60 unidades em estoque, se o estoque estiver abaixo dessa quantidade, o próprio sistema gera um novo pedido com a quantidade encontrada no ponto de ressuprimento, assim, gerando um novo pedido de forma automática de 60 unidades.
 
+[Referência para o cálculo ](https://www.linkana.com/blog/como-calcular-ponto-ressuprimento/) 
+
 ## Aprovação com Envio Imediato a Fornecedores
 
 Contatos com fornecedores podem atrasar o fluxo de trabalho, ocasionando muitas vezes em esquecimento. Pensando nisso, ao gerar uma nova aprovação de um pedido, este já é automáticamente enviado ao e-mail cadastrado do fornecedor. Tornando a operação mais ágil.
